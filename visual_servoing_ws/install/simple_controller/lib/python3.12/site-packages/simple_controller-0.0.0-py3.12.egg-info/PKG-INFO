@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Name: simple-controller
+Version: 0.0.0
+Summary: Nodo puente entre ROS 2 y Arduino/ESP32 mediante SimpleController
+Maintainer: Osvaldo Flores Oropeza
+Maintainer-email: osvaldofloresoropeza@hotmail.com
+License: MIT
+Provides-Extra: test
+License-File: LICENSE
+License-File: LICENSE:Zone.Identifier

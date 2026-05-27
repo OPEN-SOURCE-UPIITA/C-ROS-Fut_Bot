@@ -1,0 +1,52 @@
+[0.019s] Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control -- -j4 -l4
+[0.060s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.443s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.498s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.515s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.533s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.555s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.656s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.659s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.779s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.897s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.953s] -- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.997s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.061s] -- Found visualization_msgs: 5.3.7 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.318s] -- Configuring done (1.3s)
+[1.375s] -- Generating done (0.0s)
+[1.392s] -- Build files have been written to: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control
+[1.499s] [ 20%] Built target pi_turn_sequencer
+[1.499s] [ 40%] Built target pi_straight_sequencer
+[1.506s] [ 50%] [32mBuilding CXX object CMakeFiles/ball_planner.dir/src/ball_planner.cpp.o[0m
+[1.524s] [ 70%] Built target visual_tracker_node
+[1.569s] [ 90%] Built target pure_pursuit_node
+[25.736s] [100%] [32m[1mLinking CXX executable ball_planner[0m
+[26.679s] [100%] Built target ball_planner
+[26.697s] Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control -- -j4 -l4
+[26.712s] Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control
+[26.723s] -- Install configuration: ""
+[26.724s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/control/pi_straight_sequencer
+[26.724s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/control/pi_turn_sequencer
+[26.725s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/control/visual_tracker_node
+[26.726s] -- Installing: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/control/ball_planner
+[26.743s] -- Set non-toolchain portion of runtime path of "/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/control/ball_planner" to ""
+[26.743s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/control/pure_pursuit_node
+[26.744s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control//launch
+[26.744s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control//launch/pruebas_ball_planner_launch.py
+[26.744s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control//launch/navigation_launch.py
+[26.744s] -- Installing: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/ament_index/resource_index/package_run_dependencies/control
+[26.745s] -- Installing: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/ament_index/resource_index/parent_prefix_path/control
+[26.746s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/environment/ament_prefix_path.sh
+[26.746s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/environment/ament_prefix_path.dsv
+[26.746s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/environment/path.sh
+[26.747s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/environment/path.dsv
+[26.747s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/local_setup.bash
+[26.747s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/local_setup.sh
+[26.747s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/local_setup.zsh
+[26.748s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/local_setup.dsv
+[26.748s] -- Installing: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.dsv
+[26.748s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/ament_index/resource_index/packages/control
+[26.748s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/cmake/controlConfig.cmake
+[26.748s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/cmake/controlConfig-version.cmake
+[26.749s] -- Installing: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.xml
+[26.750s] Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control

@@ -1,0 +1,38 @@
+[1.259s] Invoking command in '/home/oswi/prueba_lidar_ws/src/ms200_driver': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oswi/prueba_lidar_ws/build/ms200_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ms200_driver build --build-base /home/oswi/prueba_lidar_ws/build/ms200_driver/build install --record /home/oswi/prueba_lidar_ws/build/ms200_driver/install.log --single-version-externally-managed install_data
+[1.670s] running egg_info
+[1.671s] creating ../../build/ms200_driver/ms200_driver.egg-info
+[1.701s] writing ../../build/ms200_driver/ms200_driver.egg-info/PKG-INFO
+[1.702s] writing dependency_links to ../../build/ms200_driver/ms200_driver.egg-info/dependency_links.txt
+[1.702s] writing entry points to ../../build/ms200_driver/ms200_driver.egg-info/entry_points.txt
+[1.703s] writing requirements to ../../build/ms200_driver/ms200_driver.egg-info/requires.txt
+[1.703s] writing top-level names to ../../build/ms200_driver/ms200_driver.egg-info/top_level.txt
+[1.703s] writing manifest file '../../build/ms200_driver/ms200_driver.egg-info/SOURCES.txt'
+[1.768s] reading manifest file '../../build/ms200_driver/ms200_driver.egg-info/SOURCES.txt'
+[1.769s] adding license file 'LICENSE'
+[1.769s] writing manifest file '../../build/ms200_driver/ms200_driver.egg-info/SOURCES.txt'
+[1.770s] running build
+[1.770s] running build_py
+[1.770s] creating /home/oswi/prueba_lidar_ws/build/ms200_driver/build
+[1.771s] creating /home/oswi/prueba_lidar_ws/build/ms200_driver/build/lib
+[1.771s] creating /home/oswi/prueba_lidar_ws/build/ms200_driver/build/lib/ms200_driver
+[1.771s] copying ms200_driver/__init__.py -> /home/oswi/prueba_lidar_ws/build/ms200_driver/build/lib/ms200_driver
+[1.771s] copying ms200_driver/ms200_node.py -> /home/oswi/prueba_lidar_ws/build/ms200_driver/build/lib/ms200_driver
+[1.772s] running install
+[1.780s] running install_lib
+[1.814s] creating /home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages/ms200_driver
+[1.814s] copying /home/oswi/prueba_lidar_ws/build/ms200_driver/build/lib/ms200_driver/__init__.py -> /home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages/ms200_driver
+[1.815s] copying /home/oswi/prueba_lidar_ws/build/ms200_driver/build/lib/ms200_driver/ms200_node.py -> /home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages/ms200_driver
+[1.815s] byte-compiling /home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages/ms200_driver/__init__.py to __init__.cpython-312.pyc
+[1.816s] byte-compiling /home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages/ms200_driver/ms200_node.py to ms200_node.cpython-312.pyc
+[1.818s] running install_data
+[1.819s] creating /home/oswi/prueba_lidar_ws/install/ms200_driver/share/ament_index
+[1.819s] creating /home/oswi/prueba_lidar_ws/install/ms200_driver/share/ament_index/resource_index
+[1.819s] creating /home/oswi/prueba_lidar_ws/install/ms200_driver/share/ament_index/resource_index/packages
+[1.819s] copying resource/ms200_driver -> /home/oswi/prueba_lidar_ws/install/ms200_driver/share/ament_index/resource_index/packages
+[1.820s] copying package.xml -> /home/oswi/prueba_lidar_ws/install/ms200_driver/share/ms200_driver
+[1.820s] running install_egg_info
+[1.853s] Copying ../../build/ms200_driver/ms200_driver.egg-info to /home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages/ms200_driver-0.0.0-py3.12.egg-info
+[1.854s] running install_scripts
+[2.067s] Installing ms200_node script to /home/oswi/prueba_lidar_ws/install/ms200_driver/lib/ms200_driver
+[2.068s] writing list of installed files to '/home/oswi/prueba_lidar_ws/build/ms200_driver/install.log'
+[2.118s] Invoked command in '/home/oswi/prueba_lidar_ws/src/ms200_driver' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oswi/prueba_lidar_ws/build/ms200_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oswi/prueba_lidar_ws/install/ms200_driver/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ms200_driver build --build-base /home/oswi/prueba_lidar_ws/build/ms200_driver/build install --record /home/oswi/prueba_lidar_ws/build/ms200_driver/install.log --single-version-externally-managed install_data

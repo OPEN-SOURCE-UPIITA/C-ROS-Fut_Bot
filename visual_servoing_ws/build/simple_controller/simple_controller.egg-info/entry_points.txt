@@ -1,0 +1,2 @@
+[console_scripts]
+simple_controller_node = simple_controller.simple_controller_node:main

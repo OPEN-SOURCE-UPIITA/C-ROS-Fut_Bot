@@ -1,0 +1,12 @@
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/uninstall.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/vision_artificial_uninstall.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/camera_node.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/calibrator_node.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/detector_node.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/test.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/edit_cache.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/rebuild_cache.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/list_install_components.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/install.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/install/local.dir
+/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial/CMakeFiles/install/strip.dir

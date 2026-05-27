@@ -1,0 +1,255 @@
+[1.097s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.097s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7787530c0380>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x778753095340>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x778753095340>>, mixin_verb=('build',))
+[1.496s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.497s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.497s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.498s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.498s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.504s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws'
+[1.504s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.504s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.505s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.505s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.505s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.706s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.709s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.709s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.709s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.709s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.710s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.710s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.710s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.710s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.710s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.713s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.713s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.713s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.715s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.715s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.715s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.715s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.715s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extensions ['ignore', 'ignore_ament_install']
+[1.715s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extension 'ignore'
+[1.720s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extension 'ignore_ament_install'
+[1.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extensions ['colcon_pkg']
+[1.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extension 'colcon_pkg'
+[1.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extensions ['colcon_meta']
+[1.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extension 'colcon_meta'
+[1.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extensions ['ros']
+[1.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/control) by extension 'ros'
+[1.756s] DEBUG:colcon.colcon_core.package_identification:Package 'src/control' with type 'ros.ament_cmake' and name 'control'
+[1.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extensions ['ignore', 'ignore_ament_install']
+[1.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extension 'ignore'
+[1.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extension 'ignore_ament_install'
+[1.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extensions ['colcon_pkg']
+[1.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extension 'colcon_pkg'
+[1.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extensions ['colcon_meta']
+[1.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extension 'colcon_meta'
+[1.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extensions ['ros']
+[1.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/simple_controller) by extension 'ros'
+[1.781s] DEBUG:colcon.colcon_core.package_identification:Package 'src/simple_controller' with type 'ros.ament_python' and name 'simple_controller'
+[1.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extensions ['ignore', 'ignore_ament_install']
+[1.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extension 'ignore'
+[1.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extension 'ignore_ament_install'
+[1.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extensions ['colcon_pkg']
+[1.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extension 'colcon_pkg'
+[1.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extensions ['colcon_meta']
+[1.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extension 'colcon_meta'
+[1.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extensions ['ros']
+[1.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_artificial) by extension 'ros'
+[1.791s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vision_artificial' with type 'ros.ament_cmake' and name 'vision_artificial'
+[1.791s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.791s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.792s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.792s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.792s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.982s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.982s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.012s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install
+[2.017s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 339 installed packages in /opt/ros/jazzy
+[2.029s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.751s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'cmake_args' from command line to 'None'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'cmake_target' from command line to 'None'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'cmake_clean_cache' from command line to 'False'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'cmake_clean_first' from command line to 'False'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'cmake_force_configure' from command line to 'False'
+[2.752s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'ament_cmake_args' from command line to 'None'
+[2.753s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'catkin_cmake_args' from command line to 'None'
+[2.753s] Level 5:colcon.colcon_core.verb:set package 'control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.753s] DEBUG:colcon.colcon_core.verb:Building package 'control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control', 'merge_install': False, 'path': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control', 'symlink_install': False, 'test_result_base': None}
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'cmake_args' from command line to 'None'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'cmake_target' from command line to 'None'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'cmake_clean_first' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'cmake_force_configure' from command line to 'False'
+[2.754s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'ament_cmake_args' from command line to 'None'
+[2.755s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[2.756s] Level 5:colcon.colcon_core.verb:set package 'simple_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.757s] DEBUG:colcon.colcon_core.verb:Building package 'simple_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller', 'merge_install': False, 'path': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/simple_controller', 'symlink_install': False, 'test_result_base': None}
+[2.758s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'cmake_args' from command line to 'None'
+[2.758s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'cmake_target' from command line to 'None'
+[2.759s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.759s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'cmake_clean_cache' from command line to 'False'
+[2.759s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'cmake_clean_first' from command line to 'False'
+[2.759s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'cmake_force_configure' from command line to 'False'
+[2.759s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'ament_cmake_args' from command line to 'None'
+[2.759s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'catkin_cmake_args' from command line to 'None'
+[2.759s] Level 5:colcon.colcon_core.verb:set package 'vision_artificial' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.759s] DEBUG:colcon.colcon_core.verb:Building package 'vision_artificial' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial', 'merge_install': False, 'path': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/vision_artificial', 'symlink_install': False, 'test_result_base': None}
+[2.760s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.762s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.763s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control' with build type 'ament_cmake'
+[2.764s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control'
+[2.805s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.807s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.807s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.828s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/simple_controller' with build type 'ament_python'
+[2.834s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_controller', 'ament_prefix_path')
+[2.835s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/hook/ament_prefix_path.ps1'
+[2.842s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/hook/ament_prefix_path.dsv'
+[2.845s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/hook/ament_prefix_path.sh'
+[2.849s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.849s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.875s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/vision_artificial' with build type 'ament_cmake'
+[2.875s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/vision_artificial'
+[2.876s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.876s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.939s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control -- -j4 -l4
+[4.237s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/simple_controller'
+[4.237s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.238s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.284s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial -- -j4 -l4
+[4.298s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control -- -j4 -l4
+[4.372s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control
+[4.498s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(control)
+[4.501s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control
+[4.563s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control' for CMake module files
+[4.568s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control' for CMake config files
+[4.583s] Level 1:colcon.colcon_core.shell:create_environment_hook('control', 'cmake_prefix_path')
+[4.585s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/hook/cmake_prefix_path.ps1'
+[4.586s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/hook/cmake_prefix_path.dsv'
+[4.589s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/hook/cmake_prefix_path.sh'
+[4.605s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib'
+[4.612s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/bin'
+[4.624s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/pkgconfig/control.pc'
+[4.627s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/python3.12/site-packages'
+[4.628s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/bin'
+[4.652s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.ps1'
+[4.670s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.dsv'
+[4.680s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.sh'
+[4.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.bash'
+[4.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.zsh'
+[4.728s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/colcon-core/packages/control)
+[4.742s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(control)
+[4.746s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control' for CMake module files
+[4.757s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control' for CMake config files
+[4.758s] Level 1:colcon.colcon_core.shell:create_environment_hook('control', 'cmake_prefix_path')
+[4.760s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/hook/cmake_prefix_path.ps1'
+[4.769s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/hook/cmake_prefix_path.dsv'
+[4.775s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/hook/cmake_prefix_path.sh'
+[4.779s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib'
+[4.780s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/bin'
+[4.780s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/pkgconfig/control.pc'
+[4.782s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/lib/python3.12/site-packages'
+[4.783s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/bin'
+[4.784s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.ps1'
+[4.787s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.dsv'
+[4.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.sh'
+[4.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.bash'
+[4.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/control/package.zsh'
+[4.793s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control/share/colcon-core/packages/control)
+[10.485s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/simple_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_controller build --build-base /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build install --record /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/install.log --single-version-externally-managed install_data
+[15.391s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller' for CMake module files
+[15.392s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/simple_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_controller build --build-base /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build install --record /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/install.log --single-version-externally-managed install_data
+[15.396s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller' for CMake config files
+[15.401s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib'
+[15.402s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/bin'
+[15.402s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/pkgconfig/simple_controller.pc'
+[15.403s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages'
+[15.404s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_controller', 'pythonpath')
+[15.405s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/hook/pythonpath.ps1'
+[15.406s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/hook/pythonpath.dsv'
+[15.408s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/hook/pythonpath.sh'
+[15.410s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/bin'
+[15.410s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_controller)
+[15.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/package.ps1'
+[15.413s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/package.dsv'
+[15.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/package.sh'
+[15.416s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/package.bash'
+[15.417s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller/package.zsh'
+[15.419s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/colcon-core/packages/simple_controller)
+[60.850s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial -- -j4 -l4
+[60.856s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial
+[60.966s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_artificial)
+[60.968s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial' for CMake module files
+[60.969s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial
+[60.982s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial' for CMake config files
+[61.006s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_artificial', 'cmake_prefix_path')
+[61.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/hook/cmake_prefix_path.ps1'
+[61.012s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/hook/cmake_prefix_path.dsv'
+[61.015s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/hook/cmake_prefix_path.sh'
+[61.017s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib'
+[61.018s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/bin'
+[61.018s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/pkgconfig/vision_artificial.pc'
+[61.019s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/python3.12/site-packages'
+[61.020s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/bin'
+[61.021s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.ps1'
+[61.027s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.dsv'
+[61.032s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.sh'
+[61.038s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.bash'
+[61.040s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.zsh'
+[61.042s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/colcon-core/packages/vision_artificial)
+[61.044s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_artificial)
+[61.044s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial' for CMake module files
+[61.047s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial' for CMake config files
+[61.050s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_artificial', 'cmake_prefix_path')
+[61.051s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/hook/cmake_prefix_path.ps1'
+[61.055s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/hook/cmake_prefix_path.dsv'
+[61.060s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/hook/cmake_prefix_path.sh'
+[61.064s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib'
+[61.065s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/bin'
+[61.065s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/pkgconfig/vision_artificial.pc'
+[61.066s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/python3.12/site-packages'
+[61.068s] Level 1:colcon.colcon_core.environment:checking '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/bin'
+[61.070s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.ps1'
+[61.082s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.dsv'
+[61.083s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.sh'
+[61.086s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.bash'
+[61.090s] INFO:colcon.colcon_core.shell:Creating package script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.zsh'
+[61.091s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/colcon-core/packages/vision_artificial)
+[61.092s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[61.092s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[61.092s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[61.092s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[61.177s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[61.178s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[61.179s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[61.251s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[61.254s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/local_setup.ps1'
+[61.268s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/_local_setup_util_ps1.py'
+[61.275s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/setup.ps1'
+[61.279s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/local_setup.sh'
+[61.281s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/_local_setup_util_sh.py'
+[61.287s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/setup.sh'
+[61.297s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/local_setup.bash'
+[61.302s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/setup.bash'
+[61.311s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/local_setup.zsh'
+[61.318s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/setup.zsh'

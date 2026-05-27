@@ -1,0 +1,9 @@
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/uninstall.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/c_ros_sim_uninstall.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/test.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/edit_cache.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/rebuild_cache.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/list_install_components.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/install.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/install/local.dir
+/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/build/c_ros_sim/CMakeFiles/install/strip.dir

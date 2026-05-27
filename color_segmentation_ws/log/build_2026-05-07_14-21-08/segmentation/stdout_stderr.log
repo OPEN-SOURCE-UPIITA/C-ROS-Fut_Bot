@@ -1,0 +1,25 @@
+[ 33%] Built target camera_node
+[ 66%] Built target detector_node
+[100%] Built target calibrator_node
+-- Install configuration: ""
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/lib/segmentation/camera_node
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/lib/segmentation/calibrator_node
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/lib/segmentation/detector_node
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/launch
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/launch/vision_launch.py
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/config
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/ament_index/resource_index/package_run_dependencies/segmentation
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/ament_index/resource_index/parent_prefix_path/segmentation
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/environment/ament_prefix_path.sh
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/environment/ament_prefix_path.dsv
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/environment/path.sh
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/environment/path.dsv
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/local_setup.bash
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/local_setup.sh
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/local_setup.zsh
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/local_setup.dsv
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/package.dsv
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/ament_index/resource_index/packages/segmentation
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/cmake/segmentationConfig.cmake
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/cmake/segmentationConfig-version.cmake
+-- Installing: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/package.xml

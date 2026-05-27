@@ -1,0 +1,14 @@
+[0.019s] Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control -- -j4 -l4
+[0.132s] [ 20%] Built target pi_straight_sequencer
+[0.133s] [ 30%] [32mBuilding CXX object CMakeFiles/ball_planner.dir/src/ball_planner.cpp.o[0m
+[0.133s] [ 50%] Built target visual_tracker_node
+[0.139s] [ 70%] Built target pi_turn_sequencer
+[0.173s] [ 90%] Built target pure_pursuit_node
+[0.555s] [01m[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:9:10:[m[K [01;31m[Kfatal error: [m[Ksensor_msgs/msg/laser_scan.hpp: No such file or directory
+[0.555s]     9 | #include [01;31m[K"sensor_msgs/msg/laser_scan.hpp"[m[K
+[0.555s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.555s] compilation terminated.
+[0.560s] gmake[2]: *** [CMakeFiles/ball_planner.dir/build.make:76: CMakeFiles/ball_planner.dir/src/ball_planner.cpp.o] Error 1
+[0.560s] gmake[1]: *** [CMakeFiles/Makefile2:223: CMakeFiles/ball_planner.dir/all] Error 2
+[0.561s] gmake: *** [Makefile:146: all] Error 2
+[0.564s] Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control -- -j4 -l4

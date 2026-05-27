@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/simple_controller/simple_controller.egg-info
+writing ../../build/simple_controller/simple_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/simple_controller/simple_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/simple_controller/simple_controller.egg-info/entry_points.txt
+writing requirements to ../../build/simple_controller/simple_controller.egg-info/requires.txt
+writing top-level names to ../../build/simple_controller/simple_controller.egg-info/top_level.txt
+writing manifest file '../../build/simple_controller/simple_controller.egg-info/SOURCES.txt'
+reading manifest file '../../build/simple_controller/simple_controller.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/simple_controller/simple_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build
+creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib
+creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+copying simple_controller/__init__.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+copying simple_controller/simplecontroller.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+copying simple_controller/simple_controller_node.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+running install
+running install_lib
+creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+copying /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller/__init__.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+copying /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller/simplecontroller.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+copying /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller/simple_controller_node.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+byte-compiling /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller/simplecontroller.py to simplecontroller.cpython-312.pyc
+byte-compiling /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller/simple_controller_node.py to simple_controller_node.cpython-312.pyc
+running install_data
+creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index
+creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index/resource_index
+creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index/resource_index/packages
+copying resource/simple_controller -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index/resource_index/packages
+copying package.xml -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller
+running install_egg_info
+Copying ../../build/simple_controller/simple_controller.egg-info to /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller-0.0.0-py3.12.egg-info
+running install_scripts
+Installing simple_controller_node script to /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/simple_controller
+writing list of installed files to '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/install.log'

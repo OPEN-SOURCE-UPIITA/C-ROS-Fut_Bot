@@ -1,0 +1,281 @@
+[0.000000] (-) TimerEvent: {}
+[0.001155] (-) JobUnselected: {'identifier': 'simple_controller'}
+[0.001582] (-) JobUnselected: {'identifier': 'vision_artificial'}
+[0.001744] (control) JobQueued: {'identifier': 'control', 'dependencies': OrderedDict()}
+[0.001847] (control) JobStarted: {'identifier': 'control'}
+[0.016986] (control) JobProgress: {'identifier': 'control', 'progress': 'cmake'}
+[0.017940] (control) JobProgress: {'identifier': 'control', 'progress': 'build'}
+[0.018854] (control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control', '--', '-j4', '-l4'], 'cwd': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'oswi', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/oswi', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2475', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install:/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'oswi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'oswi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/oswi-MacBookAir7-2:@/tmp/.ICE-unix/2276,unix/oswi-MacBookAir7-2:/tmp/.ICE-unix/2276', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/46329207_2fa8_4e4b_aa51_e906dc4d2c96', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RK7LP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.277', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control:/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/install/c_ros_sim:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control:/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/install/c_ros_sim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy'}), 'shell': False}
+[0.101438] (-) TimerEvent: {}
+[0.136697] (control) StdoutLine: {'line': b'[ 20%] Built target pi_straight_sequencer\n'}
+[0.137486] (control) StdoutLine: {'line': b'[ 40%] Built target visual_tracker_node\n'}
+[0.156260] (control) StdoutLine: {'line': b'[ 60%] Built target pi_turn_sequencer\n'}
+[0.160498] (control) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/ball_planner.dir/src/ball_planner.cpp.o\x1b[0m\n'}
+[0.182944] (control) StdoutLine: {'line': b'[ 90%] Built target pure_pursuit_node\n'}
+[0.201541] (-) TimerEvent: {}
+[0.301883] (-) TimerEvent: {}
+[0.402216] (-) TimerEvent: {}
+[0.502545] (-) TimerEvent: {}
+[0.602885] (-) TimerEvent: {}
+[0.703233] (-) TimerEvent: {}
+[0.803586] (-) TimerEvent: {}
+[0.903934] (-) TimerEvent: {}
+[1.004298] (-) TimerEvent: {}
+[1.104642] (-) TimerEvent: {}
+[1.204983] (-) TimerEvent: {}
+[1.305345] (-) TimerEvent: {}
+[1.405701] (-) TimerEvent: {}
+[1.506069] (-) TimerEvent: {}
+[1.606434] (-) TimerEvent: {}
+[1.706754] (-) TimerEvent: {}
+[1.807128] (-) TimerEvent: {}
+[1.907459] (-) TimerEvent: {}
+[2.007814] (-) TimerEvent: {}
+[2.108142] (-) TimerEvent: {}
+[2.208498] (-) TimerEvent: {}
+[2.308857] (-) TimerEvent: {}
+[2.409177] (-) TimerEvent: {}
+[2.509534] (-) TimerEvent: {}
+[2.609879] (-) TimerEvent: {}
+[2.710253] (-) TimerEvent: {}
+[2.810599] (-) TimerEvent: {}
+[2.910958] (-) TimerEvent: {}
+[3.011318] (-) TimerEvent: {}
+[3.111640] (-) TimerEvent: {}
+[3.211966] (-) TimerEvent: {}
+[3.312310] (-) TimerEvent: {}
+[3.412654] (-) TimerEvent: {}
+[3.512964] (-) TimerEvent: {}
+[3.613320] (-) TimerEvent: {}
+[3.713695] (-) TimerEvent: {}
+[3.814048] (-) TimerEvent: {}
+[3.914433] (-) TimerEvent: {}
+[3.919437] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:111:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.919915] (control) StderrLine: {'line': b'  111 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.header.frame_id = (ns == "/" || ns == "") ? "odom" : ns.substr(1) + "/odom";\n'}
+[3.920243] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.923770] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:112:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.924124] (control) StderrLine: {'line': b'  112 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.header.stamp = this->now();\n'}
+[3.924431] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.926862] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:113:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.927204] (control) StderrLine: {'line': b'  113 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.ns = "repulsion";\n'}
+[3.927453] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.929340] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:114:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.929599] (control) StderrLine: {'line': b'  114 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.id = 0;\n'}
+[3.929816] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.931857] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:115:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.932102] (control) StderrLine: {'line': b'  115 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.type = visualization_msgs::msg::Marker::ARROW;\n'}
+[3.932321] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.935671] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:116:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.936045] (control) StderrLine: {'line': b'  116 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.action = visualization_msgs::msg::Marker::ADD;\n'}
+[3.936310] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.941003] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:120:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstart_point\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.941448] (control) StderrLine: {'line': b'  120 |     \x1b[01;31m\x1b[Kstart_point\x1b[m\x1b[K.x = robot_x_;\n'}
+[3.941751] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.944862] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:121:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstart_point\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.945230] (control) StderrLine: {'line': b'  121 |     \x1b[01;31m\x1b[Kstart_point\x1b[m\x1b[K.y = robot_y_;\n'}
+[3.945490] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.948046] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:122:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstart_point\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.948399] (control) StderrLine: {'line': b'  122 |     \x1b[01;31m\x1b[Kstart_point\x1b[m\x1b[K.z = 0.25;\n'}
+[3.948631] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.951206] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:126:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kend_point\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.951687] (control) StderrLine: {'line': b'  126 |     \x1b[01;31m\x1b[Kend_point\x1b[m\x1b[K.x = robot_x_ + (rep_x_);\n'}
+[3.951944] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.954525] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:127:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kend_point\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.954872] (control) StderrLine: {'line': b'  127 |     \x1b[01;31m\x1b[Kend_point\x1b[m\x1b[K.y = robot_y_ + (rep_y_);\n'}
+[3.955136] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.957856] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:128:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kend_point\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.958168] (control) StderrLine: {'line': b'  128 |     \x1b[01;31m\x1b[Kend_point\x1b[m\x1b[K.z = 0.25;\n'}
+[3.958342] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.960678] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:130:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.960909] (control) StderrLine: {'line': b'  130 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.points.push_back(start_point);\n'}
+[3.961073] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.963297] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:131:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.963539] (control) StderrLine: {'line': b'  131 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.points.push_back(end_point);\n'}
+[3.963786] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.965983] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:134:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.966268] (control) StderrLine: {'line': b'  134 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.scale.x = 0.005;\n'}
+[3.966639] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.968999] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:135:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.969476] (control) StderrLine: {'line': b'  135 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.scale.y = 0.01;\n'}
+[3.969814] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.971929] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:136:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.972312] (control) StderrLine: {'line': b'  136 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.scale.z = 0.01;\n'}
+[3.972665] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.974923] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:139:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.975188] (control) StderrLine: {'line': b'  139 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.color.r = 1.0;\n'}
+[3.975372] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.977649] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:140:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.977868] (control) StderrLine: {'line': b'  140 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.color.g = 0.0;\n'}
+[3.978026] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.980254] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:141:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.980492] (control) StderrLine: {'line': b'  141 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.color.b = 0.0;\n'}
+[3.980652] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.982894] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:142:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kmarker\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.983157] (control) StderrLine: {'line': b'  142 |     \x1b[01;31m\x1b[Kmarker\x1b[m\x1b[K.color.a = 1.0; // Transparencia (1.0 = s\xc3\xb3lido)\n'}
+[3.983425] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.986616] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:144:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_marker_\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.987007] (control) StderrLine: {'line': b'  144 |     \x1b[01;31m\x1b[Kpub_marker_\x1b[m\x1b[K->publish(marker);\n'}
+[3.987280] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.987735] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:145:4:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 after class definition\n'}
+[3.988594] (control) StderrLine: {'line': b'  145 |   }\n'}
+[3.988855] (control) StderrLine: {'line': b'      |    \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[3.989104] (control) StderrLine: {'line': b'      |    \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[3.989342] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KBallPlannerNode::\x1b[01;32m\x1b[KBallPlannerNode\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.989627] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:18:50:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kclass \xe2\x80\x98\x1b[01m\x1b[KBallPlannerNode\x1b[m\x1b[K\xe2\x80\x99 does not have any field named \xe2\x80\x98\x1b[01m\x1b[Khas_odom_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.989901] (control) StderrLine: {'line': b'   18 |   BallPlannerNode() : Node("ball_planner_node"), \x1b[01;31m\x1b[Khas_odom_\x1b[m\x1b[K(false)\n'}
+[3.990270] (control) StderrLine: {'line': b'      |                                                  \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[3.999969] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:25:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_path_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.000421] (control) StderrLine: {'line': b'   25 |     \x1b[01;31m\x1b[Kpub_path_\x1b[m\x1b[K = this->create_publisher<nav_msgs::msg::Path>("planned_path", 10);\n'}
+[4.000725] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.014553] (-) TimerEvent: {}
+[4.015707] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:28:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_marker_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.016158] (control) StderrLine: {'line': b'   28 |     \x1b[01;31m\x1b[Kpub_marker_\x1b[m\x1b[K = this->create_publisher<visualization_msgs::msg::Marker>("repulsion_vector", 10);\n'}
+[4.016476] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.029319] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:31:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksub_odom_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.029630] (control) StderrLine: {'line': b'   31 |     \x1b[01;31m\x1b[Ksub_odom_\x1b[m\x1b[K = this->create_subscription<nav_msgs::msg::Odometry>(\n'}
+[4.029813] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.082628] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:34:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksub_vision_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.082974] (control) StderrLine: {'line': b'   34 |     \x1b[01;31m\x1b[Ksub_vision_\x1b[m\x1b[K = this->create_subscription<geometry_msgs::msg::Point>(\n'}
+[4.083200] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.083537] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:35:63:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvision_callback\x1b[m\x1b[K\xe2\x80\x99 is not a member of \xe2\x80\x98\x1b[01m\x1b[KBallPlannerNode\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.083727] (control) StderrLine: {'line': b'   35 |       "vision/ball_position", 10, std::bind(&BallPlannerNode::\x1b[01;31m\x1b[Kvision_callback\x1b[m\x1b[K, this, std::placeholders::_1));\n'}
+[4.083964] (control) StderrLine: {'line': b'      |                                                               \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.092655] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:37:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksub_scan_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.092957] (control) StderrLine: {'line': b'   37 |     \x1b[01;31m\x1b[Ksub_scan_\x1b[m\x1b[K = this->create_subscription<sensor_msgs::msg::LaserScan>(\n'}
+[4.093128] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.114683] (-) TimerEvent: {}
+[4.148337] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid BallPlannerNode::\x1b[01;32m\x1b[Kodom_callback\x1b[m\x1b[K(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.148654] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:49:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krobot_x_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.148841] (control) StderrLine: {'line': b'   49 |     \x1b[01;31m\x1b[Krobot_x_\x1b[m\x1b[K = msg->pose.pose.position.x;\n'}
+[4.148994] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.160868] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:50:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krobot_y_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.161103] (control) StderrLine: {'line': b'   50 |     \x1b[01;31m\x1b[Krobot_y_\x1b[m\x1b[K = msg->pose.pose.position.y;\n'}
+[4.161232] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.175755] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:54:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krobot_theta_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.176155] (control) StderrLine: {'line': b'   54 |     \x1b[01;31m\x1b[Krobot_theta_\x1b[m\x1b[K = std::atan2(siny_cosp, cosy_cosp);\n'}
+[4.176460] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.192687] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:56:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khas_odom_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.193080] (control) StderrLine: {'line': b'   56 |     \x1b[01;31m\x1b[Khas_odom_\x1b[m\x1b[K = true;\n'}
+[4.193342] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.212469] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid BallPlannerNode::\x1b[01;32m\x1b[Kscan_callback\x1b[m\x1b[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.212861] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:61:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khas_odom_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.213123] (control) StderrLine: {'line': b'   61 |     if (!\x1b[01;31m\x1b[Khas_odom_\x1b[m\x1b[K) return;\n'}
+[4.213375] (control) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.214768] (-) TimerEvent: {}
+[4.228721] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:73:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krobot_theta_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.229033] (control) StderrLine: {'line': b'   73 |         double angle_global = \x1b[01;31m\x1b[Krobot_theta_\x1b[m\x1b[K + angle_local;\n'}
+[4.229216] (control) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.239198] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:102:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krep_x_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.239552] (control) StderrLine: {'line': b'  102 |     \x1b[01;31m\x1b[Krep_x_\x1b[m\x1b[K = force_x;\n'}
+[4.239734] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.248011] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:103:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krep_y_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.248298] (control) StderrLine: {'line': b'  103 |     \x1b[01;31m\x1b[Krep_y_\x1b[m\x1b[K = force_y;\n'}
+[4.248501] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.257690] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid\x1b[01;32m\x1b[K vision_callback\x1b[m\x1b[K(geometry_msgs::msg::Point_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.258011] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:149:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Khas_odom_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.258201] (control) StderrLine: {'line': b'  149 |     if (!\x1b[01;31m\x1b[Khas_odom_\x1b[m\x1b[K) return;\n'}
+[4.258402] (control) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.258867] (control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[4.259026] (control) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171\x1b[m\x1b[K,\n'}
+[4.259225] (control) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:5\x1b[m\x1b[K:\n'}
+[4.259345] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:152:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.259493] (control) StderrLine: {'line': b'  152 |     RCLCPP_INFO_ONCE(\x1b[01;31m\x1b[Kthis\x1b[m\x1b[K->get_logger(), "\xc2\xa1Visi\xc3\xb3n recibida! Calculando Curvas de Bezier...");\n'}
+[4.259624] (control) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.259782] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:152:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.259937] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:152:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[4.260094] (control) StderrLine: {'line': b'  152 |     \x1b[01;31m\x1b[KRCLCPP_INFO_ONCE\x1b[m\x1b[K(this->get_logger(), "\xc2\xa1Visi\xc3\xb3n recibida! Calculando Curvas de Bezier...");\n'}
+[4.260211] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.260529] (control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K:\n'}
+[4.260805] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:152:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.261013] (control) StderrLine: {'line': b'  152 |     RCLCPP_INFO_ONCE(\x1b[01;31m\x1b[Kthis\x1b[m\x1b[K->get_logger(), "\xc2\xa1Visi\xc3\xb3n recibida! Calculando Curvas de Bezier...");\n'}
+[4.261195] (control) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.261386] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:152:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.261568] (control) StderrLine: {'line': b'  152 |     RCLCPP_INFO_ONCE(\x1b[01;31m\x1b[Kthis\x1b[m\x1b[K->get_logger(), "\xc2\xa1Visi\xc3\xb3n recibida! Calculando Curvas de Bezier...");\n'}
+[4.261742] (control) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.261913] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:154:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.262111] (control) StderrLine: {'line': b'  154 |     double hfov = \x1b[01;31m\x1b[Kthis\x1b[m\x1b[K->get_parameter("camera_hfov").as_double();\n'}
+[4.262301] (control) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.262500] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:155:20:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.262694] (control) StderrLine: {'line': b'  155 |     double width = \x1b[01;31m\x1b[Kthis\x1b[m\x1b[K->get_parameter("image_width").as_double();\n'}
+[4.262879] (control) StderrLine: {'line': b'      |                    \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.267140] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:163:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krobot_x_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.267567] (control) StderrLine: {'line': b'  163 |     double global_ball_x = \x1b[01;31m\x1b[Krobot_x_\x1b[m\x1b[K + distance_m * std::cos(robot_theta_ + angle_to_ball_local);\n'}
+[4.267831] (control) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.276478] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:163:61:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krobot_theta_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.276787] (control) StderrLine: {'line': b'  163 |     double global_ball_x = robot_x_ + distance_m * std::cos(\x1b[01;31m\x1b[Krobot_theta_\x1b[m\x1b[K + angle_to_ball_local);\n'}
+[4.276972] (control) StderrLine: {'line': b'      |                                                             \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.282795] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:164:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krobot_y_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.283193] (control) StderrLine: {'line': b'  164 |     double global_ball_y = \x1b[01;31m\x1b[Krobot_y_\x1b[m\x1b[K + distance_m * std::sin(robot_theta_ + angle_to_ball_local);\n'}
+[4.283452] (control) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.283669] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:169:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.283938] (control) StderrLine: {'line': b'  169 |     std::string ns = \x1b[01;31m\x1b[Kthis\x1b[m\x1b[K->get_namespace();\n'}
+[4.284220] (control) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.284833] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:174:29:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of \xe2\x80\x98\x1b[01m\x1b[Kthis\x1b[m\x1b[K\xe2\x80\x99 in non-member function\n'}
+[4.285215] (control) StderrLine: {'line': b'  174 |     path_msg.header.stamp = \x1b[01;31m\x1b[Kthis\x1b[m\x1b[K->now();\n'}
+[4.285492] (control) StderrLine: {'line': b'      |                             \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.291380] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:181:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krep_x_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.291788] (control) StderrLine: {'line': b'  181 |     double P1_x = robot_x_ + k * std::cos(robot_theta_) + \x1b[01;31m\x1b[Krep_x_\x1b[m\x1b[K;\n'}
+[4.292048] (control) StderrLine: {'line': b'      |                                                           \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.297180] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:182:59:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krep_y_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.297559] (control) StderrLine: {'line': b'  182 |     double P1_y = robot_y_ + k * std::sin(robot_theta_) + \x1b[01;31m\x1b[Krep_y_\x1b[m\x1b[K;\n'}
+[4.297826] (control) StderrLine: {'line': b'      |                                                           \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.304597] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:204:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_path_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.304986] (control) StderrLine: {'line': b'  204 |     \x1b[01;31m\x1b[Kpub_path_\x1b[m\x1b[K->publish(path_msg);\n'}
+[4.305261] (control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.314904] (-) TimerEvent: {}
+[4.351482] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:\x1b[m\x1b[K At global scope:\n'}
+[4.351928] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:217:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected declaration before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.352236] (control) StderrLine: {'line': b'  217 | \x1b[01;31m\x1b[K}\x1b[m\x1b[K;\n'}
+[4.352536] (control) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.415025] (-) TimerEvent: {}
+[4.516388] (-) TimerEvent: {}
+[4.616719] (-) TimerEvent: {}
+[4.717082] (-) TimerEvent: {}
+[4.817444] (-) TimerEvent: {}
+[4.917813] (-) TimerEvent: {}
+[5.018178] (-) TimerEvent: {}
+[5.118540] (-) TimerEvent: {}
+[5.218912] (-) TimerEvent: {}
+[5.319283] (-) TimerEvent: {}
+[5.419697] (-) TimerEvent: {}
+[5.520084] (-) TimerEvent: {}
+[5.620451] (-) TimerEvent: {}
+[5.720854] (-) TimerEvent: {}
+[5.821297] (-) TimerEvent: {}
+[5.921701] (-) TimerEvent: {}
+[6.022107] (-) TimerEvent: {}
+[6.122508] (-) TimerEvent: {}
+[6.222938] (-) TimerEvent: {}
+[6.323385] (-) TimerEvent: {}
+[6.423797] (-) TimerEvent: {}
+[6.524202] (-) TimerEvent: {}
+[6.624608] (-) TimerEvent: {}
+[6.725021] (-) TimerEvent: {}
+[6.825455] (-) TimerEvent: {}
+[6.925898] (-) TimerEvent: {}
+[7.026376] (-) TimerEvent: {}
+[7.126818] (-) TimerEvent: {}
+[7.228583] (-) TimerEvent: {}
+[7.329012] (-) TimerEvent: {}
+[7.429432] (-) TimerEvent: {}
+[7.529831] (-) TimerEvent: {}
+[7.630241] (-) TimerEvent: {}
+[7.730671] (-) TimerEvent: {}
+[7.832584] (-) TimerEvent: {}
+[7.932999] (-) TimerEvent: {}
+[8.033406] (-) TimerEvent: {}
+[8.133830] (-) TimerEvent: {}
+[8.234253] (-) TimerEvent: {}
+[8.334720] (-) TimerEvent: {}
+[8.436430] (-) TimerEvent: {}
+[8.536773] (-) TimerEvent: {}
+[8.637121] (-) TimerEvent: {}
+[8.737443] (-) TimerEvent: {}
+[8.837762] (-) TimerEvent: {}
+[8.938091] (-) TimerEvent: {}
+[8.989461] (control) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ball_planner.dir/build.make:76: CMakeFiles/ball_planner.dir/src/ball_planner.cpp.o] Error 1\n'}
+[8.989865] (control) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:223: CMakeFiles/ball_planner.dir/all] Error 2\n'}
+[8.990289] (control) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[8.992959] (control) CommandEnded: {'returncode': 2}
+[9.010540] (control) JobEnded: {'identifier': 'control', 'rc': 2}
+[9.021869] (-) EventReactorShutdown: {}

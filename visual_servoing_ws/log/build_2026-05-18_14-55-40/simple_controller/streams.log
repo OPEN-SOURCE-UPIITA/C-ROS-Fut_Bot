@@ -1,0 +1,41 @@
+[7.421s] Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/simple_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_controller build --build-base /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build install --record /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/install.log --single-version-externally-managed install_data
+[9.870s] running egg_info
+[9.874s] creating ../../build/simple_controller/simple_controller.egg-info
+[9.973s] writing ../../build/simple_controller/simple_controller.egg-info/PKG-INFO
+[9.974s] writing dependency_links to ../../build/simple_controller/simple_controller.egg-info/dependency_links.txt
+[9.976s] writing entry points to ../../build/simple_controller/simple_controller.egg-info/entry_points.txt
+[9.978s] writing requirements to ../../build/simple_controller/simple_controller.egg-info/requires.txt
+[9.980s] writing top-level names to ../../build/simple_controller/simple_controller.egg-info/top_level.txt
+[9.981s] writing manifest file '../../build/simple_controller/simple_controller.egg-info/SOURCES.txt'
+[10.271s] reading manifest file '../../build/simple_controller/simple_controller.egg-info/SOURCES.txt'
+[10.271s] adding license file 'LICENSE'
+[10.276s] writing manifest file '../../build/simple_controller/simple_controller.egg-info/SOURCES.txt'
+[10.280s] running build
+[10.280s] running build_py
+[10.280s] creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build
+[10.284s] creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib
+[10.284s] creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+[10.284s] copying simple_controller/__init__.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+[10.285s] copying simple_controller/simplecontroller.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+[10.285s] copying simple_controller/simple_controller_node.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller
+[10.295s] running install
+[10.334s] running install_lib
+[10.447s] creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+[10.447s] copying /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller/__init__.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+[10.455s] copying /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller/simplecontroller.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+[10.462s] copying /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build/lib/simple_controller/simple_controller_node.py -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller
+[10.463s] byte-compiling /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller/__init__.py to __init__.cpython-312.pyc
+[10.463s] byte-compiling /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller/simplecontroller.py to simplecontroller.cpython-312.pyc
+[10.463s] byte-compiling /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller/simple_controller_node.py to simple_controller_node.cpython-312.pyc
+[10.467s] running install_data
+[10.468s] creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index
+[10.468s] creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index/resource_index
+[10.468s] creating /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index/resource_index/packages
+[10.469s] copying resource/simple_controller -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/ament_index/resource_index/packages
+[10.469s] copying package.xml -> /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/share/simple_controller
+[10.469s] running install_egg_info
+[10.591s] Copying ../../build/simple_controller/simple_controller.egg-info to /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages/simple_controller-0.0.0-py3.12.egg-info
+[10.594s] running install_scripts
+[11.401s] Installing simple_controller_node script to /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/simple_controller
+[11.403s] writing list of installed files to '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/install.log'
+[11.526s] Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/simple_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_controller build --build-base /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/build install --record /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/simple_controller/install.log --single-version-externally-managed install_data

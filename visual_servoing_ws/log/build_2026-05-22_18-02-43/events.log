@@ -1,0 +1,131 @@
+[0.000000] (-) TimerEvent: {}
+[0.000477] (-) JobUnselected: {'identifier': 'simple_controller'}
+[0.000962] (-) JobUnselected: {'identifier': 'vision_artificial'}
+[0.001048] (control) JobQueued: {'identifier': 'control', 'dependencies': OrderedDict()}
+[0.001108] (control) JobStarted: {'identifier': 'control'}
+[0.017768] (control) JobProgress: {'identifier': 'control', 'progress': 'cmake'}
+[0.018841] (control) JobProgress: {'identifier': 'control', 'progress': 'build'}
+[0.019779] (control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control', '--', '-j4', '-l4'], 'cwd': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'oswi', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/oswi', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2475', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install:/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'oswi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'oswi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/oswi-MacBookAir7-2:@/tmp/.ICE-unix/2276,unix/oswi-MacBookAir7-2:/tmp/.ICE-unix/2276', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/46329207_2fa8_4e4b_aa51_e906dc4d2c96', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RK7LP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.277', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control:/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/install/c_ros_sim:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/control', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/control:/home/oswi/C-ROS/C-ROS-FutBot/simulation_ws/install/c_ros_sim:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy'}), 'shell': False}
+[0.099772] (-) TimerEvent: {}
+[0.141934] (control) StdoutLine: {'line': b'[ 20%] Built target visual_tracker_node\n'}
+[0.142353] (control) StdoutLine: {'line': b'[ 40%] Built target pi_straight_sequencer\n'}
+[0.145080] (control) StdoutLine: {'line': b'[ 60%] Built target pi_turn_sequencer\n'}
+[0.152738] (control) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/ball_planner.dir/src/ball_planner.cpp.o\x1b[0m\n'}
+[0.185468] (control) StdoutLine: {'line': b'[ 90%] Built target pure_pursuit_node\n'}
+[0.199894] (-) TimerEvent: {}
+[0.300238] (-) TimerEvent: {}
+[0.400562] (-) TimerEvent: {}
+[0.500962] (-) TimerEvent: {}
+[0.604187] (-) TimerEvent: {}
+[0.704574] (-) TimerEvent: {}
+[0.805012] (-) TimerEvent: {}
+[0.905389] (-) TimerEvent: {}
+[1.005777] (-) TimerEvent: {}
+[1.106170] (-) TimerEvent: {}
+[1.206555] (-) TimerEvent: {}
+[1.306969] (-) TimerEvent: {}
+[1.407360] (-) TimerEvent: {}
+[1.507734] (-) TimerEvent: {}
+[1.608099] (-) TimerEvent: {}
+[1.708474] (-) TimerEvent: {}
+[1.808858] (-) TimerEvent: {}
+[1.909241] (-) TimerEvent: {}
+[2.009612] (-) TimerEvent: {}
+[2.110008] (-) TimerEvent: {}
+[2.210383] (-) TimerEvent: {}
+[2.310755] (-) TimerEvent: {}
+[2.411123] (-) TimerEvent: {}
+[2.511507] (-) TimerEvent: {}
+[2.611886] (-) TimerEvent: {}
+[2.712287] (-) TimerEvent: {}
+[2.812657] (-) TimerEvent: {}
+[2.913034] (-) TimerEvent: {}
+[3.013398] (-) TimerEvent: {}
+[3.113796] (-) TimerEvent: {}
+[3.214154] (-) TimerEvent: {}
+[3.314510] (-) TimerEvent: {}
+[3.414869] (-) TimerEvent: {}
+[3.515246] (-) TimerEvent: {}
+[3.615601] (-) TimerEvent: {}
+[3.715965] (-) TimerEvent: {}
+[3.816316] (-) TimerEvent: {}
+[3.916667] (-) TimerEvent: {}
+[4.016998] (-) TimerEvent: {}
+[4.117313] (-) TimerEvent: {}
+[4.135078] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid BallPlannerNode::\x1b[01;32m\x1b[Kscan_callback\x1b[m\x1b[K(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.135598] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:62:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ka function-definition is not allowed here before \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[4.135930] (control) StderrLine: {'line': b'   62 |   \x1b[01;31m\x1b[K{\x1b[m\x1b[K\n'}
+[4.136232] (control) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.139018] (control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/src/control/src/ball_planner.cpp:59:67:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.139422] (control) StderrLine: {'line': b'   59 |   void scan_callback(\x1b[01;35m\x1b[Kconst sensor_msgs::msg::LaserScan::SharedPtr msg\x1b[m\x1b[K)\n'}
+[4.139733] (control) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[4.217448] (-) TimerEvent: {}
+[4.318001] (-) TimerEvent: {}
+[4.418383] (-) TimerEvent: {}
+[4.518786] (-) TimerEvent: {}
+[4.620051] (-) TimerEvent: {}
+[4.720454] (-) TimerEvent: {}
+[4.820859] (-) TimerEvent: {}
+[4.921281] (-) TimerEvent: {}
+[5.021673] (-) TimerEvent: {}
+[5.122127] (-) TimerEvent: {}
+[5.222586] (-) TimerEvent: {}
+[5.323020] (-) TimerEvent: {}
+[5.423410] (-) TimerEvent: {}
+[5.523839] (-) TimerEvent: {}
+[5.624461] (-) TimerEvent: {}
+[5.724881] (-) TimerEvent: {}
+[5.825317] (-) TimerEvent: {}
+[5.925734] (-) TimerEvent: {}
+[6.026201] (-) TimerEvent: {}
+[6.126616] (-) TimerEvent: {}
+[6.227016] (-) TimerEvent: {}
+[6.327403] (-) TimerEvent: {}
+[6.427773] (-) TimerEvent: {}
+[6.528155] (-) TimerEvent: {}
+[6.628554] (-) TimerEvent: {}
+[6.729019] (-) TimerEvent: {}
+[6.829441] (-) TimerEvent: {}
+[6.929872] (-) TimerEvent: {}
+[7.030284] (-) TimerEvent: {}
+[7.130711] (-) TimerEvent: {}
+[7.231155] (-) TimerEvent: {}
+[7.331584] (-) TimerEvent: {}
+[7.432038] (-) TimerEvent: {}
+[7.532444] (-) TimerEvent: {}
+[7.632872] (-) TimerEvent: {}
+[7.733311] (-) TimerEvent: {}
+[7.833745] (-) TimerEvent: {}
+[7.934186] (-) TimerEvent: {}
+[8.034590] (-) TimerEvent: {}
+[8.135011] (-) TimerEvent: {}
+[8.235412] (-) TimerEvent: {}
+[8.335833] (-) TimerEvent: {}
+[8.436243] (-) TimerEvent: {}
+[8.536649] (-) TimerEvent: {}
+[8.637036] (-) TimerEvent: {}
+[8.737443] (-) TimerEvent: {}
+[8.837840] (-) TimerEvent: {}
+[8.938241] (-) TimerEvent: {}
+[9.038650] (-) TimerEvent: {}
+[9.139125] (-) TimerEvent: {}
+[9.239504] (-) TimerEvent: {}
+[9.339889] (-) TimerEvent: {}
+[9.440321] (-) TimerEvent: {}
+[9.540705] (-) TimerEvent: {}
+[9.641071] (-) TimerEvent: {}
+[9.741424] (-) TimerEvent: {}
+[9.841772] (-) TimerEvent: {}
+[9.942127] (-) TimerEvent: {}
+[10.042483] (-) TimerEvent: {}
+[10.142846] (-) TimerEvent: {}
+[10.243205] (-) TimerEvent: {}
+[10.343554] (-) TimerEvent: {}
+[10.443924] (-) TimerEvent: {}
+[10.532413] (control) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ball_planner.dir/build.make:76: CMakeFiles/ball_planner.dir/src/ball_planner.cpp.o] Error 1\n'}
+[10.532826] (control) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:223: CMakeFiles/ball_planner.dir/all] Error 2\n'}
+[10.533170] (control) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[10.536333] (control) CommandEnded: {'returncode': 2}
+[10.544569] (-) TimerEvent: {}
+[10.554462] (control) JobEnded: {'identifier': 'control', 'rc': 2}
+[10.565728] (-) EventReactorShutdown: {}

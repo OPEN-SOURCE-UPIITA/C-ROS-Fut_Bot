@@ -1,0 +1,15 @@
+[ 33%] Built target camera_node
+[ 66%] Built target detector_node
+[100%] Built target calibrator_node
+-- Install configuration: ""
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/lib/segmentation/camera_node
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/lib/segmentation/calibrator_node
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/lib/segmentation/detector_node
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/launch
+-- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/install/segmentation/share/segmentation/launch/vision_launch.py
+[31mCMake Error at cmake_install.cmake:118 (file):
+  file INSTALL cannot find
+  "/home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/src/segmentation/config":
+  No such file or directory.
+
+[0m

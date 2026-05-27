@@ -1,0 +1,33 @@
+[0.034s] Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial -- -j4 -l4
+[0.201s] [ 33%] Built target camera_node
+[0.267s] [ 50%] [32mBuilding CXX object CMakeFiles/detector_node.dir/src/detector_node.cpp.o[0m
+[37.375s] [ 66%] [32m[1mLinking CXX executable detector_node[0m
+[39.369s] [ 66%] Built target detector_node
+[39.455s] [100%] Built target calibrator_node
+[39.480s] Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial -- -j4 -l4
+[39.500s] Invoking command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial
+[39.524s] -- Install configuration: ""
+[39.525s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/vision_artificial/camera_node
+[39.526s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/vision_artificial/calibrator_node
+[39.526s] -- Installing: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/vision_artificial/detector_node
+[39.541s] -- Set non-toolchain portion of runtime path of "/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/lib/vision_artificial/detector_node" to ""
+[39.542s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/launch
+[39.542s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/launch/vision_launch.py:Zone.Identifier
+[39.543s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/launch/vision_launch.py
+[39.544s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/config
+[39.544s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/ament_index/resource_index/package_run_dependencies/vision_artificial
+[39.545s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/ament_index/resource_index/parent_prefix_path/vision_artificial
+[39.545s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/environment/ament_prefix_path.sh
+[39.546s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/environment/ament_prefix_path.dsv
+[39.546s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/environment/path.sh
+[39.546s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/environment/path.dsv
+[39.547s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/local_setup.bash
+[39.548s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/local_setup.sh
+[39.548s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/local_setup.zsh
+[39.549s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/local_setup.dsv
+[39.550s] -- Installing: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.dsv
+[39.550s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/ament_index/resource_index/packages/vision_artificial
+[39.550s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/cmake/vision_artificialConfig.cmake
+[39.550s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/cmake/vision_artificialConfig-version.cmake
+[39.551s] -- Up-to-date: /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/vision_artificial/share/vision_artificial/package.xml
+[39.551s] Invoked command in '/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/install/simple_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/oswi/C-ROS/C-ROS-FutBot/visual_servoing_ws/build/vision_artificial
