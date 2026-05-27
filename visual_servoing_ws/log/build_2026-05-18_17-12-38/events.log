@@ -1,5 +1,0 @@
-[0.000000] (-) TimerEvent: {}
-[0.000255] (-) JobUnselected: {'identifier': 'control'}
-[0.000424] (-) JobUnselected: {'identifier': 'simple_controller'}
-[0.000640] (-) JobUnselected: {'identifier': 'vision_artificial'}
-[0.000878] (-) EventReactorShutdown: {}

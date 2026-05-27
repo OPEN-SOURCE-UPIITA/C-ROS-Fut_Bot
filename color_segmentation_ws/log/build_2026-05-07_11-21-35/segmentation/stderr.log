@@ -1,6 +1,0 @@
-[31mCMake Error at cmake_install.cmake:118 (file):
-  file INSTALL cannot find
-  "/home/oswi/C-ROS/C-ROS-FutBot/color_segmentation_ws/src/segmentation/config":
-  No such file or directory.
-
-[0m
